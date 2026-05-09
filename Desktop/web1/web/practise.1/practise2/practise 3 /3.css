@@ -1,0 +1,12 @@
+#container {
+  display: flex;
+  gap: 10px;
+}
+
+#container div {
+  width: 100px;
+  height: 100px;
+  color: white;
+  text-align: center;
+  line-height: 100px;
+}

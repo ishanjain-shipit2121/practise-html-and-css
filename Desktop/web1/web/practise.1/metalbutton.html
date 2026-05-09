@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Liquid Metal Button</title>
+<style>
+  body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #0f0f0f;
+    margin: 0;
+    font-family: sans-serif;
+  }
+
+  .metal-btn {
+    position: relative;
+    padding: 18px 50px;
+    font-size: 20px;
+    color: #fff;
+    border: none;
+    border-radius: 40px;
+    cursor: pointer;
+    overflow: hidden;
+    background: linear-gradient(145deg, #cfcfcf, #6e6e6e);
+    box-shadow:
+      inset 2px 2px 5px rgba(255,255,255,0.6),
+      inset -5px -5px 10px rgba(0,0,0,0.8),
+      0 10px 20px rgba(0,0,0,0.6);
+    transition: transform 0.2s ease;
+  }
+
+  .metal-btn:active {
+    transform: scale(0.96);
+  }
+
+  /* Liquid shine layer */
+  .shine {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(circle at center,
+      rgba(255,255,255,0.9),
+      rgba(255,255,255,0.2) 40%,
+      transparent 70%);
+    opacity: 0.3;
+    transform: translate(-50%, -50%);
+    pointer-events: none;
+    transition: opacity 0.2s;
+  }
+
+  .metal-btn:hover .shine {
+    opacity: 0.6;
+  }
+
+</style>
+</head>
+<body>
+
+<button class="metal-btn">
+  Liquid Metal
+  <div class="shine"></div>
+</button>
+
+<script>
+  const btn = document.querySelector(".metal-btn");
+  const shine = document.querySelector(".shine");
+
+  btn.addEventListener("mousemove", (e) => {
+    const rect = btn.getBoundingClientRect();
+    const x = e.clientX - rect.left;
+    const y = e.clientY - rect.top;
+
+    const moveX = (x / rect.width) * 100;
+    const moveY = (y / rect.height) * 100;
+
+    shine.style.transform = `translate(${moveX - 50}%, ${moveY - 50}%)`;
+  });
+
+  btn.addEventListener("mouseleave", () => {
+    shine.style.transform = `translate(-50%, -50%)`;
+  });
+</script>
+
+</body>
+</html>

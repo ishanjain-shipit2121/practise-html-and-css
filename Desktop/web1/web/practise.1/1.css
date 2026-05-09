@@ -1,0 +1,41 @@
+*{
+  text-align: centre;
+}
+#maintopic {
+  color: blue;
+}
+.para{
+  color: aqua;
+  background-color: black;
+}
+
+
+h1{
+  background-color: rgb(228, 213, 213);
+  letter-spacing: 4;
+}
+h1,
+h2,
+h5{
+  font-family: grid-template-rows 1fr;
+}
+div button{
+  background-color: blueviolet;
+  color: black;
+}
+button:hover{
+  background-color: aqua;
+  color: yellowgreen;
+}
+
+p:nth-of-type(2n){
+  colour: red:
+}
+
+h1::first-letter {
+  color: brown;
+}
+#yes:checked + label{
+  color: darkgreen;
+}
+

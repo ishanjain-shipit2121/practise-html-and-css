@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stylish Green & Black Button</title>
+    <style>
+        .stylish-btn {
+            display: inline-block;
+            padding: 12px 24px;
+            background: linear-gradient(135deg, #000000, #333333);
+            color: #ffffff;
+            text-decoration: none;
+            border: 2px solid #00ff00;
+            border-radius: 8px;
+            font-family: Arial, sans-serif;
+            font-size: 16px;
+            font-weight: bold;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+            cursor: pointer;
+        }
+
+        .stylish-btn:hover {
+            background: linear-gradient(135deg, #00ff00, #00cc00);
+            color: #000000;
+            border-color: #000000;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 12px rgba(0, 0, 0, 0.4);
+        }
+
+        .stylish-btn:active {
+            transform: translateY(0);
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
+        }
+    </style>
+</head>
+<body>
+    <a href="#" class="stylish-btn">Click Me</a>
+</body>
+</html>

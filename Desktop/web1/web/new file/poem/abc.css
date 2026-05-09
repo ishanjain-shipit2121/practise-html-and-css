@@ -1,0 +1,36 @@
+p {
+  color: #aa33b34d;
+  text-align: center;
+  list-style: 30px;
+}
+h1 {
+  text-align: center;
+  color: red;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+
+}
+
+h3{
+  text-align: center;
+  color: black;
+
+}
+a{
+  text-decoration: none;
+  colour: black;
+
+}
+
+button {
+  text-decoration: underline;
+  color: green;
+}
+
+text area{
+  background-color: black;}
+
+  span{
+    text-decoration: underline;
+
+  }
+  
